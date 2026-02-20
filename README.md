@@ -1,6 +1,5 @@
-# ttusharb
 # 💫 About Me:
-I am currently working on C# .NET, .NET Core API, WPF, Angular latest version, typescript, CSS, MS SQL, ASP .NET MVC, Python<br><br>I am looking to collaborate on web and desktop digitalized application<br>I am working on building end to end desktop and web applications and DSA leetcode problems solution in c# .NET and Python.<br> 
+I am currently working on C# .NET, .NET Core API, WPF, Angular latest version, typescript, CSS, MS SQL, ASP .NET MVC, Python<br><br>I am looking to collaborate on web and desktop digitalised application<br>I am looking help with building end to end desktop and web applications and DSA leetcode problems solution in c# .NEt and Python.<br> 
 
 
 ## 🌐 Socials:
