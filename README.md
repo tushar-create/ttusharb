@@ -1,8 +1,3 @@
-# 💫 About Me:
-I am currently working on C# .NET, .NET Core API, WPF, Angular latest version, typescript, CSS, MS SQL, ASP .NET MVC, Python<br><br>I am looking to collaborate on web and desktop digitalised application<br>I am looking help with building end to end desktop and web applications and DSA leetcode problems solution in c# .NEt and Python.<br> 
-
-
-## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/ttusharb) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/ttusharb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tushar.bhilare2006@gmail.com) 
 
 # 💻 Tech Stack:
